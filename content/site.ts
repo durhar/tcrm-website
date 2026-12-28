@@ -102,11 +102,6 @@ export const schedule = [
 ];
 export const joinByZoom = { href: "", placeholder: true };
 
-export const scripture = {
-  text: "The grass withers, the flower fades, but the word of our God will stand forever.",
-  reference: "Isaiah 40:8 (ESV)",
-};
-
 export const giving = {
   intro:
     "Your generosity keeps our doors open, our prayer lines running and our hands reaching into the community. Thank you for giving with a willing heart.",

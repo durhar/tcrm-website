@@ -23,10 +23,10 @@ export function DailyVerse({ initial }: { initial: Verse }) {
   }, [verse.date]);
 
   return (
-    <div className="verse-card">
+    <figure className="wrap verse-of-day">
       <h2>Verse of the Day</h2>
-      <p>{verse.text}</p>
-      <p className="verse-ref">{verse.reference} (KJV)</p>
-    </div>
+      <blockquote>{verse.text}</blockquote>
+      <figcaption>{verse.reference} (KJV)</figcaption>
+    </figure>
   );
 }
