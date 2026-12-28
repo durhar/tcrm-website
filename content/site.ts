@@ -118,7 +118,7 @@ export const giving = {
   benevity: "https://causes.benevity.org/causes/124-837051259RR0001",
   canadaHelps:
     "https://www.canadahelps.org/en/charities/toronto-church-on-the-rock-ministries",
-  etransfer: { email: "giving@example.com", placeholder: true },
+  etransfer: { email: "church_rock08@yahoo.com", placeholder: false },
 };
 
 export const radio = { url: "", placeholder: true };
