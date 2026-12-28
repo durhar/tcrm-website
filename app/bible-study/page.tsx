@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
+import { PageLink } from "@/components/PageLink";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
 import { bibleStudy } from "@/content/pages";
+import { zoom } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Bible Study",
@@ -14,13 +16,14 @@ export default function BibleStudyPage() {
     <>
       <PageHero id="study-hero" subject="bible" title="Bible Study" text="Read, ask questions and grow together. You do not need to know the Bible already.">
         <a className="button gold" href="#join">Join a group</a>
+        <a className="button outline" href={zoom.link} target="_blank" rel="noopener">Join on Zoom</a>
       </PageHero>
       <section className="band">
         <div className="wrap">
           <dl className="facts">
             {bibleStudy.details.map((detail) => <div key={detail.label}><dt>{detail.label}</dt><dd>{detail.value}</dd></div>)}
           </dl>
-          <Placeholder>day, time and place</Placeholder>
+          <Placeholder>day and time</Placeholder>
         </div>
       </section>
       <section>
@@ -29,6 +32,7 @@ export default function BibleStudyPage() {
             <h2>{bibleStudy.topic}</h2>
             <p className="lead">{bibleStudy.topicText}</p>
             <Placeholder>study topic</Placeholder>
+            <p className="lead">Joining by phone? <PageLink href="/#prayer-times">See the dial-in steps</PageLink>. They are the same as for our prayer meetings.</p>
           </div>
           <SiteForm
             id="join"

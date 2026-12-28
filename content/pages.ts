@@ -84,7 +84,7 @@ export const bibleStudy = {
   details: [
     { label: "Day", value: "To be announced" },
     { label: "Time", value: "To be announced" },
-    { label: "Place", value: "To be announced" },
+    { label: "Place", value: "On Zoom" },
   ],
   topic: "Our current study topic",
   topicText: "A sentence or two about what the group is reading now will go here.",
