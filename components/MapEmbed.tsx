@@ -1,11 +1,12 @@
 "use client";
 import { useState } from "react";
+import picture from "@/content/photos/church-map.webp";
 import { church, map } from "@/content/site";
 import { Icon } from "./Icon";
 
 const preview = process.env.NEXT_PUBLIC_PREVIEW === "1";
 
-/** Google Maps, loaded only when asked, to keep the page fast. */
+/** A map picture centred on the church. Google Maps loads only when asked, to keep the page fast. */
 export function MapEmbed() {
   const [loaded, setLoaded] = useState(false);
   const place = `${church.street}, Oshawa`;
@@ -18,10 +19,12 @@ export function MapEmbed() {
   }
   const face = (
     <>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={picture.src} width={picture.width} height={picture.height} alt={`Street map showing ${place}`} loading="lazy" />
       <span className="embed-icon"><Icon name="pin" /></span>
       <span className="embed-caption">
         <strong>{place}</strong>
-        <span>{preview ? "Open in Google Maps" : "Show the map"}</span>
+        <span>{preview ? "Open in Google Maps" : "Move and zoom the map"}</span>
       </span>
     </>
   );

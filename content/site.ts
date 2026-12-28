@@ -113,9 +113,9 @@ export const giving = {
 export const radio = { url: "", placeholder: true };
 
 export const contact = {
-  phone: "905-555-0100",
-  email: "hello@example.com",
-  placeholder: true,
+  phone: "+1 (905) 434-5577",
+  phoneLink: "tel:+19054345577",
+  email: "church_rock08@yahoo.com",
 };
 
 // Shown only if YouTube cannot be reached. Newest first.

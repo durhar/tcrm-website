@@ -302,11 +302,9 @@ h2 + .cards { margin-top: 40px; }
 .poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
 .video-card:hover .poster { transform: scale(1.04); }
 .embed-icon { position: relative; box-shadow: 0 6px 24px rgb(10 23 48 / .35); }
-.embed-face.map .embed-icon { margin-bottom: 40px; }
 .embed-caption { position: absolute; inset: auto 0 0; display: flex; align-items: end; justify-content: space-between; gap: 16px; padding: 44px 22px 18px; background: linear-gradient(transparent, rgb(10 23 48 / .92) 55%); text-align: left; }
 .embed-caption strong { font-size: 18px; line-height: 1.3; overflow-wrap: anywhere; }
 .embed-caption span { flex: none; color: var(--gold-light); font-weight: 700; font-size: 16px; }
-.embed-face.map { background: radial-gradient(circle at 50% 42%, #4a78bf 0 12%, #3a65a8 12.300% 26%, #2c5290 26.300% 42%, #21437a 42.300% 60%, #1b335f 60.300%); }
 
 .pastor-photo { position: relative; overflow: hidden; width: 100%; max-width: 430px; aspect-ratio: 4 / 5; justify-self: center; border: 8px solid var(--white); border-radius: 50%; outline: 4px solid var(--gold); background: radial-gradient(circle at 50% 42%, #fff0c9, #f8d58c 45%, #e8b04a 85%); box-shadow: 0 26px 60px rgb(13 29 58 / .28); }
 .pastor-photo img { position: absolute; top: 8%; left: 6%; width: 88%; height: auto; }
@@ -424,3 +422,12 @@ h2 + .cards { margin-top: 40px; }
   .pastor-side { position: static; }
   .pastor-side .pastor-photo { max-width: 340px; }
 }
+
+/* Map picture: shown at its own size, so street names stay readable, with the pin's tip on the church */
+.embed-face.map img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: none; }
+.embed-face.map img ~ .embed-icon, .embed-face.map:hover img ~ .embed-icon { right: auto; bottom: calc(50% + 12px); left: 50%; margin: 0; width: 64px; height: 64px; border: 4px solid var(--white); background: var(--navy); color: var(--gold-light); transform: translateX(-50%); }
+.embed-face.map .embed-icon::after { content: ""; position: absolute; top: calc(100% + 1px); left: 50%; width: 22px; height: 14px; background: var(--white); clip-path: polygon(0 0, 100% 0, 50% 100%); transform: translateX(-50%); }
+.map-section .embed { height: 460px; aspect-ratio: auto; box-shadow: 0 10px 34px rgb(13 29 58 / .14); }
+.map-credit { margin-top: 10px; font-size: 15px; color: var(--muted); }
+.details .social { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .map-section .embed { height: 380px; } .embed-face.map .embed-caption { flex-direction: column; align-items: flex-start; gap: 2px; } }
