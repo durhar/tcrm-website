@@ -1,7 +1,7 @@
 # TCRM website
 
 Website for Toronto Church on the Rock Ministries, built with [Next.js](https://nextjs.org).
-The home page is built. The other pages come next.
+All pages are built. Some content is still a placeholder.
 
 ## Run it on your computer
 
@@ -16,17 +16,19 @@ Then open http://localhost:3000.
 
 | Folder or file | What it holds |
 | --- | --- |
-| `content/site.ts` | All times, links and most wording. Start here for text changes. |
+| `content/site.ts` | Times, links, giving details and home page wording |
+| `content/pages.ts` | Wording for the other pages, including the events list |
+| `app/` | One folder per page |
 | `components/` | One file per section of the page |
 | `app/globals.css` | Colours, fonts and layout |
 | `app/layout.tsx` | Page title and search description |
 
-Items marked `placeholder: true` in `content/site.ts` still need real content.
+Items marked `placeholder: true` in the `content` folder still need real content.
 
 ## Before launch
 
 - Replace the hero artwork and logo
-- Connect the newsletter form, which does not send anything yet
+- Connect the forms and newsletter, which do not send anything yet
 - Add the check that shows the YouTube live stream when the channel is live
 
 Do not put passwords or keys in this repository. Use a `.env.local` file, which Git ignores.

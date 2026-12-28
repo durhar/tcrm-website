@@ -3,7 +3,7 @@ import { Embed } from "./Embed";
 
 export function WatchServices() {
   return (
-    <section className="watch dark" id="watch">
+    <section className="watch dark">
       <div className="wrap watch-row">
         <div>
           <h2>Watch Our Services</h2>

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { notify } from "./PageLink";
+import { notify } from "@/lib/notify";
 
 export function CopyButton({ value }: { value: string }) {
   const [copied, setCopied] = useState(false);

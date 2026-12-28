@@ -13,7 +13,7 @@ export const announcement = {
   show: true,
   text: "Join us this Sunday at 10:30 AM, in person or live on YouTube.",
   linkText: "Plan your visit",
-  href: "#visit",
+  href: "/sunday-service#plan",
 };
 
 const channel = "https://www.youtube.com/@torontochurchontherock8867";
@@ -21,6 +21,8 @@ export const youtube = {
   channel,
   live: `${channel}/live`,
   subscribe: `${channel}?sub_confirmation=1`,
+  // The public list of newest videos, used for the video grid.
+  feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCLCi0Vpg6Lv5zOx4wHcEY2g",
   // Plays the newest upload first.
   latestEmbed:
     "https://www.youtube.com/embed/videoseries?list=UULCi0Vpg6Lv5zOx4wHcEY2g",
@@ -32,15 +34,13 @@ export const map = {
   directions: `https://www.google.com/maps/dir/?api=1&destination=${query}`,
 };
 
-// `built: false` links say "coming next" until that page exists.
-export type NavLink = { label: string; href: string; built: boolean };
-export const nav: NavLink[] = [
-  { label: "Home", href: "#top", built: true },
-  { label: "About Us", href: "/about", built: false },
-  { label: "Ministries", href: "/ministries", built: false },
-  { label: "Watch & Listen", href: "/watch", built: false },
-  { label: "Events", href: "/events", built: false },
-  { label: "Contact", href: "/contact", built: false },
+export const nav = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Ministries", href: "/ministries" },
+  { label: "Watch & Listen", href: "/watch" },
+  { label: "Events", href: "/events" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const hero = {
@@ -122,3 +122,19 @@ export const giving = {
 };
 
 export const radio = { url: "", placeholder: true };
+
+export const contact = {
+  phone: "905-555-0100",
+  email: "hello@example.com",
+  placeholder: true,
+};
+
+// Shown only if YouTube cannot be reached. Newest first.
+export const recentVideos = [
+  { id: "z97xWUcSIbk", title: "For His Name Sake! | Evangelist Pauline Edwards", published: "2026-12-28T05:40:58+00:00" },
+  { id: "w4_-JSYVxqQ", title: "worship!", published: "2026-12-28T04:18:31+00:00" },
+  { id: "A5Ps02DaAiM", title: "The Name Above Every Name - Part II | Pastor Theresa Inniss", published: "2026-12-14T05:11:36+00:00" },
+  { id: "EUoLXOVYBus", title: "Worship! Bro.Rajkumar Selvaraj", published: "2026-12-14T04:38:19+00:00" },
+  { id: "FoN8KBgtrYY", title: "The Name above Every Name! | Pastor Theresa Inniss", published: "2026-12-07T05:12:21+00:00" },
+  { id: "k7T3Qanr_qo", title: "Jesus cares for you! | Evangelist Pauline Edwards", published: "2026-11-30T05:10:41+00:00" },
+];

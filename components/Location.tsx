@@ -3,7 +3,7 @@ import { Embed } from "./Embed";
 
 export function Location() {
   return (
-    <section className="location" id="visit">
+    <section className="location">
       <div className="wrap location-row">
         <div>
           <h2>Join us this Sunday</h2>

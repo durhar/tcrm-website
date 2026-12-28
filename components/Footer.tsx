@@ -14,14 +14,14 @@ export function Footer() {
         </div>
         <nav aria-label="Footer">
           <ul>
-            {nav.map((link) => <li key={link.label}><PageLink href={link.href} built={link.built}>{link.label}</PageLink></li>)}
-            <li><a href="#give">Give</a></li>
-            {features.map((page) => <li key={page.title}><PageLink href={page.href} built={false}>{page.title}</PageLink></li>)}
+            {nav.map((link) => <li key={link.label}><PageLink href={link.href}>{link.label}</PageLink></li>)}
+            <li><PageLink href="/give">Give</PageLink></li>
+            {features.map((page) => <li key={page.title}><PageLink href={page.href}>{page.title}</PageLink></li>)}
           </ul>
         </nav>
         <Newsletter />
       </div>
-      <p className="wrap legal">Registered charity {church.charityNumber}</p>
+      <p className="wrap legal">Registered charity {church.charityNumber} <PageLink href="/privacy">Privacy</PageLink></p>
     </footer>
   );
 }

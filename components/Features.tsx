@@ -11,7 +11,7 @@ export function Features() {
             <span className="card-icon"><Icon name={card.icon} /></span>
             <h3>{card.title}</h3>
             <p>{card.text}</p>
-            <PageLink href={card.href} built={false} className="more">
+            <PageLink href={card.href} className="more">
               Learn more<span className="sr"> about {card.title}</span>
             </PageLink>
           </li>

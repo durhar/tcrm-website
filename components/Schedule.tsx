@@ -1,7 +1,6 @@
-"use client";
 import { joinByZoom, schedule } from "@/content/site";
-import { notify } from "./PageLink";
 import { Placeholder } from "./Placeholder";
+import { ZoomButton } from "./ZoomButton";
 
 const letters = ["S", "M", "T", "W", "T", "F", "S"];
 
@@ -12,13 +11,7 @@ export function Schedule() {
         <div>
           <h2>Pray with us through the week</h2>
           <p>Join from home, by Zoom or by phone. Everyone is welcome, and you can simply listen.</p>
-          {joinByZoom.href ? (
-            <a className="button navy" href={joinByZoom.href}>Join by Zoom or phone</a>
-          ) : (
-            <button type="button" className="button navy" onClick={() => notify("The church’s Zoom link and phone number go here.")}>
-              Join by Zoom or phone
-            </button>
-          )}
+          <ZoomButton label="Join by Zoom or phone" />
           {joinByZoom.placeholder && <Placeholder>Zoom link and phone number</Placeholder>}
         </div>
         <ul className="meetings">

@@ -1,0 +1,31 @@
+import type { Metadata } from "next";
+import { PageLink } from "@/components/PageLink";
+import { Placeholder } from "@/components/Placeholder";
+
+export const metadata: Metadata = {
+  title: "Privacy",
+  description: "What this website collects, how Toronto Church on the Rock Ministries uses it, and how to have it removed.",
+};
+
+export default function PrivacyPage() {
+  return (
+    <section>
+      <div className="wrap prose">
+        <h1>Privacy</h1>
+        <Placeholder>draft for the church to review before launch</Placeholder>
+        <h2>What you send us</h2>
+        <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you or plan for your visit.</p>
+        <h2>Prayer requests</h2>
+        <p>Prayer requests go to our prayer team. If you tick the confidential box, only the pastor reads yours.</p>
+        <h2>Church news</h2>
+        <p>We email you church news only if you ask us to. Every email has a link to unsubscribe.</p>
+        <h2>Giving</h2>
+        <p>Gifts are made on the websites of Benevity and CanadaHelps or through your bank. This website never sees your payment details.</p>
+        <h2>Videos and maps</h2>
+        <p>YouTube videos and Google Maps load inside the page only when you choose to open them. Video pictures also come from YouTube. Google’s own privacy rules apply to these.</p>
+        <h2>Your choices</h2>
+        <p>To see, correct or remove what we hold about you, <PageLink href="/contact">contact us</PageLink>.</p>
+      </div>
+    </section>
+  );
+}

@@ -1,5 +1,5 @@
 "use client";
-import { notify } from "./PageLink";
+import { notify } from "@/lib/notify";
 
 export function Newsletter() {
   return (

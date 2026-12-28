@@ -4,7 +4,7 @@ import { Placeholder } from "./Placeholder";
 
 export function Give() {
   return (
-    <section className="give" id="give">
+    <section className="give">
       <div className="wrap">
         <div className="give-intro">
           <h2>Three ways to give</h2>
