@@ -308,9 +308,8 @@ h2 + .cards { margin-top: 40px; }
 .embed-caption span { flex: none; color: var(--gold-light); font-weight: 700; font-size: 16px; }
 .embed-face.map { background: radial-gradient(circle at 50% 42%, #4a78bf 0 12%, #3a65a8 12.300% 26%, #2c5290 26.300% 42%, #21437a 42.300% 60%, #1b335f 60.300%); }
 
-.pastor-photo { position: relative; overflow: hidden; border-radius: 240px 240px var(--radius) var(--radius); background: linear-gradient(#8fc1ea, #ffe9b8 60%, #f6c667); }
-.pastor-photo::before { content: ""; position: absolute; left: 50%; top: 14%; width: 92%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(#fffdf5, #fff3cf 55%, transparent 72%); transform: translateX(-50%); }
-.pastor-photo img { position: relative; display: block; width: 100%; height: auto; padding-top: 12%; }
+.pastor-photo { position: relative; overflow: hidden; width: 100%; max-width: 430px; aspect-ratio: 4 / 5; justify-self: center; border: 8px solid var(--white); border-radius: 50%; outline: 4px solid var(--gold); background: radial-gradient(circle at 50% 42%, #fff0c9, #f8d58c 45%, #e8b04a 85%); box-shadow: 0 26px 60px rgb(13 29 58 / .28); }
+.pastor-photo img { position: absolute; top: 8%; left: 6%; width: 88%; height: auto; }
 .pastor { background: var(--white); }
 .pastor-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
 .pastor-name { margin-top: 12px; font: 400 clamp(23px, 2.4vw, 30px)/1.25 var(--serif), serif; }
@@ -352,7 +351,7 @@ h2 + .cards { margin-top: 40px; }
 @media (max-width: 1000px) { .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 860px) {
   .pastor-row { grid-template-columns: minmax(0, 1fr); }
-  .pastor-photo { max-width: 400px; margin-inline: auto; }
+  .pastor-photo { max-width: 340px; margin-inline: auto; }
 }
 @media (max-width: 560px) {
   .cards.four { grid-template-columns: minmax(0, 1fr); }
