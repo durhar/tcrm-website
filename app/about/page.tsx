@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
+import { Icon } from "@/components/Icon";
 import { PageHero } from "@/components/PageHero";
 import { PageLink } from "@/components/PageLink";
 import { PastorPhoto } from "@/components/PastorPhoto";
-import { Placeholder } from "@/components/Placeholder";
 import { about } from "@/content/pages";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Who we are, what we believe and our Pastor at Toronto Church on the Rock Ministries, a multicultural, non-denominational church in Oshawa.",
+  description: "Our vision, our statement of faith and our Pastor at Toronto Church on the Rock Ministries, a multicultural, non-denominational church in Oshawa.",
 };
 
 export default function AboutPage() {
@@ -16,23 +16,26 @@ export default function AboutPage() {
       <PageHero id="about-hero" subject="cross" title="About Us" text="A church family from many cultures, following Jesus together in Oshawa." />
       <section className="pastor" id="pastor">
         <div className="wrap pastor-row">
-          <PastorPhoto />
-          <div>
+          <div className="pastor-side">
+            <PastorPhoto />
             <h2>Pastor</h2>
-            <p className="pastor-name">{about.pastor.name}</p>
-            <p>{about.pastor.text}</p>
-            {about.pastor.placeholder && <Placeholder>the Pastor’s introduction</Placeholder>}
+            <p className="pastor-name">{about.pastor}</p>
             <PageLink className="button navy" href="/watch">Watch recent messages</PageLink>
           </div>
-        </div>
-      </section>
-      <section className="dark">
-        <div className="wrap">
-          <h2>What we believe</h2>
-          <ul className="points">
-            {about.beliefs.map((belief) => <li key={belief.title}><h3>{belief.title}</h3><p>{belief.text}</p></li>)}
-          </ul>
-          <Placeholder>your full statement of beliefs</Placeholder>
+          <div>
+            <div className="vision">
+              <h2>{about.vision.title}</h2>
+              <p className="vision-quote">“{about.vision.quote}”</p>
+              {about.vision.text.map((text) => <p key={text}>{text}</p>)}
+            </div>
+            <div className="faith">
+              <h2>{about.faith.title}</h2>
+              <h3>{about.faith.subtitle}</h3>
+              <ul>
+                {about.faith.beliefs.map((belief) => <li key={belief}><Icon name="check" /><span>{belief}</span></li>)}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
       <section className="band">

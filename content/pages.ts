@@ -2,15 +2,29 @@
 // Anything marked `placeholder` still needs real content from the church.
 
 export const about = {
-  beliefs: [
-    { title: "Jesus is the answer", text: "We believe Jesus is the answer to life’s challenges." },
-    { title: "God’s Word is alive", text: "We believe God’s Word is alive and active." },
-    { title: "Everyone belongs", text: "We are multicultural and non-denominational, and you are welcome here." },
-  ],
-  pastor: {
-    name: "Theresa Inniss",
-    text: "A short introduction to Pastor Theresa will go here: their story, their heart for the church and what they love about Oshawa.",
-    placeholder: true,
+  pastor: "Theresa Inniss",
+  vision: {
+    title: "Our Vision",
+    quote: "Building Lives One At A Time",
+    text: [
+      "Through preaching and teaching the Word of God, we help individuals to experience God’s deep love for them and who they are in Jesus Christ, and that they can fulfill their God-given purpose and live a victorious life in their covenant rights and privileges.",
+      "As believers become rooted, grounded and established in the Word of God, they reach out and teach others the principles of God’s Word.",
+    ],
+  },
+  faith: {
+    title: "What We Believe",
+    subtitle: "Statement of Faith",
+    beliefs: [
+      "We believe in one God: Father, Son and Holy Spirit, Creator of all things.",
+      "We believe the Bible in its entirety is the inspired Word of God and the infallible rule of faith and conduct.",
+      "We believe that the Lord Jesus Christ, the only begotten Son of God, was conceived of the Holy Spirit, born of the Virgin Mary, was crucified, died, was buried, was resurrected, ascended into heaven and is now seated at the right hand of God the Father and is true God and true man.",
+      "We believe in personal salvation of believers through the shed blood of Jesus Christ.",
+      "We believe in sanctification through the Word of God and by the Holy Spirit, and we believe in personal holiness, purity of heart and life.",
+      "We believe in divine healing, through faith in the Name of Jesus Christ, and that healing is included in Christ’s finished work on the cross.",
+      "We believe in the resurrection of the dead, the eternal happiness of the saved, and the eternal punishment of the lost.",
+      "We believe in water baptism, in the Baptism in the Holy Spirit as distinct from the New Birth, in speaking with tongues as the Spirit of God gives utterance (Acts 2:4), in the gifts of the Spirit, and the evidence of the fruit of the Spirit. God’s Word shows that all these are available to those who believe in Jesus Christ.",
+      "We believe in the Christian’s hope of the soon coming and personal return of the Lord Jesus Christ.",
+    ],
   },
 };
 
