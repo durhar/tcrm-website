@@ -17,9 +17,16 @@ export const about = {
 export const ministries = [
   { icon: "prayer", title: "Prayer", text: "We pray together through the week, by Zoom or phone.", link: "Send a prayer request", href: "#prayer-request" },
   { icon: "children", title: "Kids", text: "Sunday School every week, and Kids Prayer by Zoom or phone.", link: "See Sunday School", href: "/sunday-school" },
-  { icon: "outreach", title: "Outreach", text: "Sharing God’s love in the local church, the community and abroad.", link: "Offer to help", href: "/contact" },
+  { icon: "outreach", title: "Outreach", text: "Sharing God’s love in the local church, the community and abroad.", link: "Volunteer with us", href: "#volunteer" },
   { icon: "training", title: "Leadership Training", text: "Helping people discover their gifts and grow in serving others.", link: "Ask about training", href: "/contact" },
 ] as const;
+
+export const volunteer = {
+  title: "Volunteer at the church",
+  text: "If you want to volunteer at the church, reach out to us. Tell us a little about yourself and we will be in touch.",
+  areas: ["Welcoming people on Sundays", "Sunday School", "Worship and music", "Prayer", "Community outreach"],
+  placeholder: true,
+};
 
 // To add an event, copy one line and change it. Past events disappear by themselves.
 // date is year-month-day.

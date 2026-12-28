@@ -15,7 +15,7 @@ export default function PrivacyPage() {
       <div className="wrap prose">
         <Placeholder>draft for the church to review before launch</Placeholder>
         <h2>What you send us</h2>
-        <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you or plan for your visit.</p>
+        <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you, plan for your visit or arrange for you to volunteer.</p>
         <h2>Prayer requests</h2>
         <p>Prayer requests go to our prayer team. If you tick the confidential box, only the pastor reads yours.</p>
         <h2>Church news</h2>

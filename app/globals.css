@@ -399,3 +399,11 @@ h2 + .cards { margin-top: 40px; }
 /* Worship videos are screen recordings, so trim the window edges and taskbar from YouTube's picture. */
 .worship .poster.remote { scale: 1.14; }
 .worship .embed-face img ~ .embed-icon { right: auto; left: 2%; }
+
+/* Volunteer */
+.volunteer .form-row > div > p { margin-top: 20px; font-size: 20px; color: #dce3f1; }
+.volunteer h3 { margin-top: 36px; font-size: 24px; }
+.volunteer ul { margin: 18px 0 24px; }
+.volunteer li { display: flex; gap: 14px; padding-block: 10px; font-size: 18px; }
+.volunteer li .icon { flex: none; width: 26px; height: 26px; padding: 4px; border-radius: 50%; background: var(--gold); color: var(--navy); stroke-width: 3; }
+.volunteer .site-form { color: var(--ink); }

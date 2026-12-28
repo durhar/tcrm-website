@@ -20,6 +20,7 @@ export function Footer() {
             {nav.map((link) => <li key={link.label}><PageLink href={link.href}>{link.label}</PageLink></li>)}
             <li><PageLink href="/give">Give</PageLink></li>
             {features.map((page) => <li key={page.title}><PageLink href={page.href}>{page.title}</PageLink></li>)}
+            <li><PageLink href="/ministries#volunteer">Volunteer</PageLink></li>
           </ul>
         </nav>
         <Newsletter />

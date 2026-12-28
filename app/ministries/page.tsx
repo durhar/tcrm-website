@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/Icon";
 import { PageHero } from "@/components/PageHero";
 import { PageLink } from "@/components/PageLink";
+import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
-import { ministries } from "@/content/pages";
+import { ministries, volunteer } from "@/content/pages";
 
 export const metadata: Metadata = {
   title: "Ministries",
-  description: "Prayer, kids, outreach and leadership training at Toronto Church on the Rock Ministries in Oshawa. Send us a prayer request.",
+  description: "Prayer, kids, outreach and leadership training at Toronto Church on the Rock Ministries in Oshawa. Volunteer with us or send a prayer request.",
 };
 
 export default function MinistriesPage() {
@@ -27,6 +28,32 @@ export default function MinistriesPage() {
             </li>
           ))}
         </ul>
+      </section>
+      <section className="dark volunteer">
+        <div className="wrap form-row">
+          <div>
+            <h2>{volunteer.title}</h2>
+            <p>{volunteer.text}</p>
+            <h3>Ways you could help</h3>
+            <ul>
+              {volunteer.areas.map((area) => <li key={area}><Icon name="check" />{area}</li>)}
+            </ul>
+            {volunteer.placeholder && <Placeholder>please confirm where you need volunteers</Placeholder>}
+          </div>
+          <SiteForm
+            id="volunteer"
+            title="Reach out to us"
+            intro="We will reply by email or phone."
+            button="Reach out"
+            fields={[
+              { name: "name", label: "Your name", autoComplete: "name" },
+              { name: "email", label: "Email", type: "email", autoComplete: "email" },
+              { name: "phone", label: "Phone", type: "tel", optional: true, autoComplete: "tel" },
+              { name: "area", label: "Where would you like to help?", type: "select", options: ["Wherever I am needed", ...volunteer.areas] },
+              { name: "about", label: "Anything you would like us to know?", type: "textarea", optional: true },
+            ]}
+          />
+        </div>
       </section>
       <section className="form-section">
         <div className="wrap narrow">
