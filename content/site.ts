@@ -9,11 +9,18 @@ export const church = {
   charityNumber: "837051259RR0001",
 };
 
+export const zoom = {
+  link: "https://us02web.zoom.us/j/6216566910",
+  phone: "(647) 374-4685",
+  phoneLink: "tel:+16473744685",
+  meetingId: "621 656 6910",
+};
+
 export const announcement = {
   show: true,
-  text: "Join us this Sunday at 10:30 AM, in person or live on YouTube.",
-  linkText: "Plan your visit",
-  href: "/sunday-service#plan",
+  text: "Join us this Sunday at 10:30 AM, online through Zoom.",
+  linkText: "Join on Zoom",
+  href: zoom.link,
 };
 
 export const facebook = "https://www.facebook.com/profile.php?id=100070637702765";
@@ -99,12 +106,6 @@ export const schedule = [
     days: [0, 1, 0, 0, 1, 0, 0],
   },
 ];
-export const zoom = {
-  link: "https://us02web.zoom.us/j/6216566910",
-  phone: "(647) 374-4685",
-  phoneLink: "tel:+16473744685",
-  meetingId: "621 656 6910",
-};
 
 export const giving = {
   intro:

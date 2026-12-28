@@ -6,7 +6,12 @@ export function Announcement() {
   return (
     <aside className="announcement" aria-label="Announcement">
       <p>
-        {announcement.text} <PageLink href={announcement.href}>{announcement.linkText}</PageLink>
+        {announcement.text}{" "}
+        {announcement.href.startsWith("http") ? (
+          <a href={announcement.href} target="_blank" rel="noopener">{announcement.linkText}</a>
+        ) : (
+          <PageLink href={announcement.href}>{announcement.linkText}</PageLink>
+        )}
       </p>
     </aside>
   );
