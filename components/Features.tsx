@@ -7,8 +7,8 @@ export function Features() {
     <section className="features" aria-label="Ways to join in">
       <ul className="wrap cards">
         {features.map((card) => (
-          <li key={card.title} className="card reveal">
-            <span className="card-icon"><Icon name={card.icon} /></span>
+          <li key={card.title} className="card art reveal">
+            <span className={`card-art ${card.icon}`}><Icon name={card.icon} /></span>
             <h3>{card.title}</h3>
             <p>{card.text}</p>
             <PageLink href={card.href} className="more">

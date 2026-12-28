@@ -16,16 +16,16 @@ export default function EventsPage() {
   const upcoming = events.filter((event) => event.date >= now).sort((a, b) => a.date.localeCompare(b.date));
   return (
     <>
-      <PageHero id="events-hero" title="Events" text="Special days and gatherings at our church." />
+      <PageHero id="events-hero" subject="lights" title="Events" text="Special days and gatherings at our church." />
       <section>
         <div className="wrap narrow">
           <h2>Coming up</h2>
           {upcoming.length === 0 && <p className="empty">No special events right now. Join us any Sunday at 10:30 AM.</p>}
           <ul className="events">
-            {upcoming.map((event) => {
+            {upcoming.map((event, i) => {
               const date = eventDate(event.date);
               return (
-                <li key={event.date + event.title}>
+                <li key={event.date + event.title} className={i === 0 ? "next" : undefined}>
                   <time dateTime={event.date}><span>{date.month}</span><strong>{date.day}</strong></time>
                   <div>
                     <h3>{event.title}</h3>

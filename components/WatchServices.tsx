@@ -1,5 +1,5 @@
 import { youtube } from "@/content/site";
-import { Embed } from "./Embed";
+import { LatestMessage } from "./LatestMessage";
 
 export function WatchServices() {
   return (
@@ -10,7 +10,7 @@ export function WatchServices() {
           <p>Live every Sunday at 10:30 AM Eastern Time. At any other time, catch up on our most recent worship and messages.</p>
           <a className="button gold" href={youtube.subscribe} target="_blank" rel="noopener">Subscribe on YouTube</a>
         </div>
-        <Embed kind="video" title="Latest service from Toronto Church on the Rock" src={youtube.latestEmbed} link={youtube.channel} />
+        <LatestMessage />
       </div>
     </section>
   );

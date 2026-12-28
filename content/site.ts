@@ -16,6 +16,8 @@ export const announcement = {
   href: "/sunday-service#plan",
 };
 
+export const facebook = "https://www.facebook.com/profile.php?id=100070637702765";
+
 const channel = "https://www.youtube.com/@torontochurchontherock8867";
 export const youtube = {
   channel,
@@ -23,9 +25,6 @@ export const youtube = {
   subscribe: `${channel}?sub_confirmation=1`,
   // The public list of newest videos, used for the video grid.
   feed: "https://www.youtube.com/feeds/videos.xml?channel_id=UCLCi0Vpg6Lv5zOx4wHcEY2g",
-  // Plays the newest upload first.
-  latestEmbed:
-    "https://www.youtube.com/embed/videoseries?list=UULCi0Vpg6Lv5zOx4wHcEY2g",
 };
 
 const query = encodeURIComponent(`${church.street}, ${church.city}`);

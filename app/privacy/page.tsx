@@ -9,9 +9,10 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
+    <>
+      <section className="dark plain-hero"><div className="wrap prose"><h1>Privacy</h1></div></section>
     <section>
       <div className="wrap prose">
-        <h1>Privacy</h1>
         <Placeholder>draft for the church to review before launch</Placeholder>
         <h2>What you send us</h2>
         <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you or plan for your visit.</p>
@@ -27,5 +28,6 @@ export default function PrivacyPage() {
         <p>To see, correct or remove what we hold about you, <PageLink href="/contact">contact us</PageLink>.</p>
       </div>
     </section>
+    </>
   );
 }

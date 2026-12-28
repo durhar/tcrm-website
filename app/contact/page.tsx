@@ -4,7 +4,7 @@ import { Icon } from "@/components/Icon";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
-import { church, contact, map, youtube } from "@/content/site";
+import { church, contact, facebook, map, youtube } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <PageHero id="contact-hero" title="Contact" text="Have a question? We would love to hear from you." />
+      <PageHero id="contact-hero" subject="lighthouse" title="Contact" text="Have a question? We would love to hear from you." />
       <section>
         <div className="wrap form-row">
           <div className="details">
@@ -26,6 +26,7 @@ export default function ContactPage() {
             <p><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
             {contact.placeholder && <Placeholder>phone and email</Placeholder>}
             <p><a className="social" href={youtube.channel} target="_blank" rel="noopener"><Icon name="youtube" />Our YouTube channel</a></p>
+            <p><a className="social" href={facebook} target="_blank" rel="noopener"><Icon name="facebook" />Our Facebook page</a></p>
           </div>
           <SiteForm
             id="contact-form"

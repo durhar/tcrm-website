@@ -13,15 +13,17 @@ export const metadata: Metadata = {
 export default function MinistriesPage() {
   return (
     <>
-      <PageHero id="ministries-hero" title="Ministries" text="Find a place to pray, grow and serve." />
+      <PageHero id="ministries-hero" subject="tree" title="Ministries" text="Find a place to pray, grow and serve." />
       <section>
-        <ul className="wrap cards two">
+        <ul className="wrap cards two wide-cards">
           {ministries.map((ministry) => (
             <li key={ministry.title} className="card reveal">
               <span className="card-icon"><Icon name={ministry.icon} /></span>
-              <h2>{ministry.title}</h2>
-              <p>{ministry.text}</p>
-              <PageLink className="more" href={ministry.href}>{ministry.link}</PageLink>
+              <div>
+                <h2>{ministry.title}</h2>
+                <p>{ministry.text}</p>
+                <PageLink className="more" href={ministry.href}>{ministry.link}</PageLink>
+              </div>
             </li>
           ))}
         </ul>

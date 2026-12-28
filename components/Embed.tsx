@@ -2,21 +2,21 @@
 import { useState } from "react";
 import { church } from "@/content/site";
 import { Icon } from "./Icon";
+import { VideoPoster } from "./VideoPoster";
 
-type Props = { kind: "video" | "map"; title: string; src: string; link: string };
+type Props = { kind: "video" | "map"; title: string; src: string; link: string; thumbnail?: string };
 const preview = process.env.NEXT_PUBLIC_PREVIEW === "1";
 
 /** A 16:9 frame that loads YouTube or Google Maps only when asked, to keep the page fast. */
-export function Embed({ kind, title, src, link }: Props) {
+export function Embed({ kind, title, src, link, thumbnail }: Props) {
   const [loaded, setLoaded] = useState(false);
   const video = kind === "video";
-  const label = video ? "Play latest service" : "Show the map";
 
   if (loaded) {
     return (
       <div className="embed">
         <iframe
-          src={video ? `${src}&autoplay=1` : src}
+          src={src}
           title={title}
           loading="lazy"
           referrerPolicy="strict-origin-when-cross-origin"
@@ -27,12 +27,16 @@ export function Embed({ kind, title, src, link }: Props) {
     );
   }
 
+  const action = video ? (preview ? "Watch on YouTube" : "Play video") : preview ? "Open in Google Maps" : "Show the map";
   const face = (
     <>
+      {video && <VideoPoster />}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      {thumbnail && !preview && <img className="poster" src={thumbnail} alt="" loading="lazy" />}
       <span className="embed-icon"><Icon name={video ? "play" : "pin"} /></span>
-      <span className="embed-label">{preview ? (video ? "Watch on YouTube" : "Open in Google Maps") : label}</span>
-      <span className="embed-sub">
-        {preview ? `The ${video ? "video" : "map"} plays right here on the finished site`.replace("map plays", "map shows") : church.name}
+      <span className="embed-caption">
+        <strong>{video ? title : `${church.street}, Oshawa`}</strong>
+        <span>{action}</span>
       </span>
     </>
   );

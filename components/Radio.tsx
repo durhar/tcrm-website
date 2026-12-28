@@ -2,6 +2,8 @@ import { radio } from "@/content/site";
 import { Icon } from "./Icon";
 import { Placeholder } from "./Placeholder";
 
+const wave = Array.from({ length: 40 }, (_, i) => Math.round(50 + 22 * Math.sin(i * 0.9) + 18 * Math.sin(i * 0.37 + 1)));
+
 export function Radio() {
   return (
     <section className="radio">
@@ -16,7 +18,7 @@ export function Radio() {
           <div className="radio-player">
             <span className="radio-play" aria-hidden="true"><Icon name="play" /></span>
             <div>
-              <div className="radio-track" aria-hidden="true" />
+              <div className="radio-wave" aria-hidden="true">{wave.map((height, i) => <span key={i} style={{ height: `${height}%` }} />)}</div>
               <Placeholder>radio audio link</Placeholder>
             </div>
           </div>

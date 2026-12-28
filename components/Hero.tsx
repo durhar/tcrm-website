@@ -1,12 +1,12 @@
 import { hero, youtube } from "@/content/site";
-import { DawnScene } from "./DawnScene";
 import { PageLink } from "./PageLink";
+import { Scene } from "./Scene";
 
 export function Hero() {
   return (
     <section className="hero">
-      {/* Swap DawnScene for the church's own video or photo when it is ready. */}
-      <DawnScene id="home" />
+      {/* Swap Scene for the church's own video or photo when it is ready. */}
+      <Scene id="home" subject="church" />
       <div className="wrap hero-text">
         <h1>{hero.title}</h1>
         <p>{hero.text}</p>

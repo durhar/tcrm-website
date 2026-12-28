@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function BibleStudyPage() {
   return (
     <>
-      <PageHero id="study-hero" title="Bible Study" text="Read, ask questions and grow together. You do not need to know the Bible already.">
+      <PageHero id="study-hero" subject="bible" title="Bible Study" text="Read, ask questions and grow together. You do not need to know the Bible already.">
         <a className="button gold" href="#join">Join a group</a>
         <ZoomButton label="Join online" className="button outline" />
       </PageHero>

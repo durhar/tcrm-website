@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Embed } from "@/components/Embed";
+import { Icon } from "@/components/Icon";
+import { LatestMessage } from "@/components/LatestMessage";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
@@ -11,18 +12,20 @@ export const metadata: Metadata = {
   description: "Join us Sundays from 10:30 AM to 12:00 PM at 890 Simcoe Street South, Oshawa. What to expect, common questions and how to plan your visit.",
 };
 
+export const revalidate = 3600;
+
 export default function SundayServicePage() {
   return (
     <>
-      <PageHero id="service-hero" title="Sunday Service" text={`Sundays, 10:30 AM to 12:00 PM, at ${church.street}, Oshawa.`}>
+      <PageHero id="service-hero" subject="church" title="Sunday Service" text={`Sundays, 10:30 AM to 12:00 PM, at ${church.street}, Oshawa.`}>
         <a className="button gold" href="#plan">Plan Your Visit</a>
         <a className="button outline" href={youtube.live} target="_blank" rel="noopener">Watch Live on YouTube</a>
       </PageHero>
       <section>
         <div className="wrap">
           <h2>What to expect</h2>
-          <ul className="points four">
-            {sundayService.expect.map((item) => <li key={item.title}><h3>{item.title}</h3><p>{item.text}</p></li>)}
+          <ul className="cards four">
+            {sundayService.expect.map((item) => <li key={item.title} className="card reveal"><span className="card-icon"><Icon name={item.icon} /></span><h3>{item.title}</h3><p>{item.text}</p></li>)}
           </ul>
         </div>
       </section>
@@ -33,7 +36,7 @@ export default function SundayServicePage() {
             <p>We stream live on YouTube every Sunday at 10:30 AM Eastern Time.</p>
             <a className="button gold" href={youtube.live} target="_blank" rel="noopener">Watch Live</a>
           </div>
-          <Embed kind="video" title="Latest service from Toronto Church on the Rock" src={youtube.latestEmbed} link={youtube.channel} />
+          <LatestMessage />
         </div>
       </section>
       <section>

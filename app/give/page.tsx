@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function GivePage() {
   return (
     <>
-      <PageHero id="give-hero" title="Give" text="Every gift, large or small, helps us share God’s love in Oshawa and beyond." />
+      <PageHero id="give-hero" subject="loaves" title="Give" text="Every gift, large or small, helps us share God’s love in Oshawa and beyond." />
       <Give />
       <section className="band">
         <div className="wrap charity">

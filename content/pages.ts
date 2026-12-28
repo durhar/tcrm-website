@@ -7,12 +7,11 @@ export const about = {
     { title: "God’s Word is alive", text: "We believe God’s Word is alive and active." },
     { title: "Everyone belongs", text: "We are multicultural and non-denominational, and you are welcome here." },
   ],
-  // Names as they appear on the church's YouTube videos.
-  leaders: [
-    { name: "Theresa Inniss", role: "Pastor" },
-    { name: "Pauline Edwards", role: "Evangelist" },
-    { name: "Rajkumar Selvaraj", role: "Worship" },
-  ],
+  pastor: {
+    name: "Theresa Inniss",
+    text: "A short introduction to Pastor Theresa will go here: their story, their heart for the church and what they love about Oshawa.",
+    placeholder: true,
+  },
 };
 
 export const ministries = [
@@ -33,11 +32,11 @@ export const events: ChurchEvent[] = [
 
 export const sundayService = {
   expect: [
-    { title: "A warm welcome", text: "Someone will greet you at the door and help you find a seat." },
-    { title: "Worship", text: "We sing together. Join in, or simply listen." },
-    { title: "A message from the Bible", text: "Practical teaching from God’s Word for everyday life." },
-    { title: "Prayer for your needs", text: "If you would like someone to pray with you, just ask." },
-  ],
+    { icon: "welcome", title: "A warm welcome", text: "Someone will greet you at the door and help you find a seat." },
+    { icon: "music", title: "Worship", text: "We sing together. Join in, or simply listen." },
+    { icon: "book", title: "A message from the Bible", text: "Practical teaching from God’s Word for everyday life." },
+    { icon: "prayer", title: "Prayer for your needs", text: "If you would like someone to pray with you, just ask." },
+  ] as const,
   faq: [
     { q: "What should I wear?", a: "Come as you are. There is no dress code.", placeholder: true },
     { q: "Is there a kids program?", a: "Yes. Sunday School runs from 11:30 AM to 12:00 PM, during the last part of the service.", placeholder: false },
@@ -48,10 +47,10 @@ export const sundayService = {
 
 export const sundaySchool = {
   groups: [
-    { name: "Little Lambs", ages: "Ages 3 to 5", text: "Bible stories, songs and simple crafts." },
-    { name: "Juniors", ages: "Ages 6 to 11", text: "Exploring the Bible through stories, questions and activities." },
-    { name: "Teens", ages: "Ages 12 to 17", text: "Honest conversation about faith and everyday life." },
-  ],
+    { icon: "lamb", name: "Little Lambs", ages: "Ages 3 to 5", text: "Bible stories, songs and simple crafts." },
+    { icon: "star", name: "Juniors", ages: "Ages 6 to 11", text: "Exploring the Bible through stories, questions and activities." },
+    { icon: "flame", name: "Teens", ages: "Ages 12 to 17", text: "Honest conversation about faith and everyday life." },
+  ] as const,
   learn: [
     "That God loves them and knows them by name",
     "The big stories of the Bible, from creation to the early church",

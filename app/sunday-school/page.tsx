@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Icon } from "@/components/Icon";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function SundaySchoolPage() {
   return (
     <>
-      <PageHero id="school-hero" title="Sunday School" text="Sundays, 11:30 AM to 12:00 PM. A happy, caring place for children to meet Jesus.">
+      <PageHero id="school-hero" subject="lambs" title="Sunday School" text="Sundays, 11:30 AM to 12:00 PM. A happy, caring place for children to meet Jesus.">
         <a className="button gold" href="#parents">Ask a question</a>
       </PageHero>
       <section>
@@ -20,7 +21,7 @@ export default function SundaySchoolPage() {
           <h2>A group for every age</h2>
           <ul className="cards groups">
             {sundaySchool.groups.map((group) => (
-              <li key={group.name} className="card reveal"><h3>{group.name}</h3><p className="who">{group.ages}</p><p>{group.text}</p></li>
+              <li key={group.name} className="card art reveal"><span className={`card-art ${group.icon}`}><Icon name={group.icon} /></span><h3>{group.name}</h3><p className="who">{group.ages}</p><p>{group.text}</p></li>
             ))}
           </ul>
           <Placeholder>class names and ages</Placeholder>
@@ -30,7 +31,7 @@ export default function SundaySchoolPage() {
         <div className="wrap form-row">
           <div>
             <h2>What children learn</h2>
-            <ul className="learn">{sundaySchool.learn.map((item) => <li key={item}>{item}</li>)}</ul>
+            <ul className="learn">{sundaySchool.learn.map((item) => <li key={item}><Icon name="check" />{item}</li>)}</ul>
           </div>
           <SiteForm
             id="parents"

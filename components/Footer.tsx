@@ -1,4 +1,4 @@
-import { church, features, nav, youtube } from "@/content/site";
+import { church, facebook, features, nav, youtube } from "@/content/site";
 import { Icon } from "./Icon";
 import { Newsletter } from "./Newsletter";
 import { PageLink } from "./PageLink";
@@ -10,7 +10,10 @@ export function Footer() {
         <div>
           <p className="footer-name">{church.name}</p>
           <address>{church.street}<br />{church.city}</address>
+          <div className="socials">
           <a className="social" href={youtube.channel} target="_blank" rel="noopener"><Icon name="youtube" />YouTube</a>
+          <a className="social" href={facebook} target="_blank" rel="noopener"><Icon name="facebook" />Facebook</a>
+          </div>
         </div>
         <nav aria-label="Footer">
           <ul>
@@ -21,7 +24,7 @@ export function Footer() {
         </nav>
         <Newsletter />
       </div>
-      <p className="wrap legal">Registered charity number {church.charityNumber} <PageLink href="/privacy">Privacy</PageLink></p>
+      <p className="wrap legal"><span>Registered charity number {church.charityNumber}</span> <PageLink href="/privacy">Privacy</PageLink></p>
     </footer>
   );
 }

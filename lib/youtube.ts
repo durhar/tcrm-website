@@ -29,3 +29,10 @@ export async function getRecentVideos(count = 6): Promise<Video[]> {
   }
   return recentVideos.slice(0, count);
 }
+
+export const isWorship = (title: string) => /^\s*worship/i.test(title);
+
+export async function getLatestMessage(): Promise<Video> {
+  const videos = await getRecentVideos(15);
+  return videos.find((video) => !isWorship(video.title)) ?? videos[0];
+}
