@@ -8,7 +8,7 @@ import { zoom } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Bible Study",
-  description: "Study the Bible with a small group from Toronto Church on the Rock Ministries, in person or online. See the current topic and sign up.",
+  description: "Study the Bible with a small group from Toronto Church on the Rock Ministries, in person or online. We are currently in the book of Ephesians.",
 };
 
 export default function BibleStudyPage() {
@@ -31,7 +31,6 @@ export default function BibleStudyPage() {
           <div>
             <h2>{bibleStudy.topic}</h2>
             <p className="lead">{bibleStudy.topicText}</p>
-            <Placeholder>study topic</Placeholder>
             <p className="lead">Joining by phone? <PageLink href="/#prayer-times">See the dial-in steps</PageLink>. They are the same as for our prayer meetings.</p>
           </div>
           <SiteForm

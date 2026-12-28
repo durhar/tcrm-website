@@ -86,6 +86,6 @@ export const bibleStudy = {
     { label: "Time", value: "To be announced" },
     { label: "Place", value: "On Zoom" },
   ],
-  topic: "Our current study topic",
-  topicText: "A sentence or two about what the group is reading now will go here.",
+  topic: "We are studying Ephesians",
+  topicText: "Ephesians is Paul's letter about God's grace, unity in the church and living out our faith each day.",
 };
