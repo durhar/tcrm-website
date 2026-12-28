@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
+import { PageLink } from "@/components/PageLink";
 import { Placeholder } from "@/components/Placeholder";
-import { Schedule } from "@/components/Schedule";
 import { events } from "@/content/pages";
 import { eventDate, today } from "@/lib/dates";
 
 export const metadata: Metadata = {
   title: "Events",
-  description: "Upcoming events and weekly prayer meetings at Toronto Church on the Rock Ministries in Oshawa.",
+  description: "Upcoming events at Toronto Church on the Rock Ministries in Oshawa.",
 };
 export const revalidate = 3600;
 
@@ -16,7 +16,7 @@ export default function EventsPage() {
   const upcoming = events.filter((event) => event.date >= now).sort((a, b) => a.date.localeCompare(b.date));
   return (
     <>
-      <PageHero id="events-hero" title="Events" text="Gather with us on Sundays, through the week and on special days." />
+      <PageHero id="events-hero" title="Events" text="Special days and gatherings at our church." />
       <section>
         <div className="wrap narrow">
           <h2>Coming up</h2>
@@ -39,7 +39,12 @@ export default function EventsPage() {
           </ul>
         </div>
       </section>
-      <Schedule />
+      <section className="band">
+        <div className="wrap band-row">
+          <h2>We also pray together every week</h2>
+          <PageLink className="button navy" href="/#prayer-times">See prayer times</PageLink>
+        </div>
+      </section>
     </>
   );
 }

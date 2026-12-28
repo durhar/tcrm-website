@@ -6,7 +6,7 @@ const letters = ["S", "M", "T", "W", "T", "F", "S"];
 
 export function Schedule() {
   return (
-    <section className="schedule">
+    <section className="schedule" id="prayer-times">
       <div className="wrap schedule-row">
         <div>
           <h2>Pray with us through the week</h2>
