@@ -1,5 +1,6 @@
 import { church, facebook, features, nav, youtube } from "@/content/site";
 import { Icon } from "./Icon";
+import { Logo } from "./Logo";
 import { Newsletter } from "./Newsletter";
 import { PageLink } from "./PageLink";
 
@@ -8,6 +9,7 @@ export function Footer() {
     <footer className="footer dark">
       <div className="wrap footer-row">
         <div>
+          <Logo size={132} />
           <p className="footer-name">{church.name}</p>
           <address>{church.street}<br />{church.city}</address>
           <div className="socials">

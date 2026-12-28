@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { church, nav } from "@/content/site";
 import { useCurrentPage } from "@/lib/useCurrentPage";
+import { Logo } from "./Logo";
 import { PageLink } from "./PageLink";
 
 export function Header() {
@@ -25,11 +26,7 @@ export function Header() {
     <header className="header" id="top">
       <div className="wrap header-row">
         <PageLink className="brand" href="/" aria-label={`${church.name}, home`} onClick={close}>
-          <svg viewBox="0 0 64 64" aria-hidden="true">
-            <circle cx="32" cy="38" r="19" fill="var(--gold)" />
-            <path d="M29 8h6v10h9v6h-9v22h-6V24h-9v-6h9z" fill="var(--paper)" />
-            <path d="M2 52c10-10 20-9 30-4s20 4 30-1c-3 9-15 15-30 15S5 60 2 52z" fill="#4a6ba3" />
-          </svg>
+          <Logo size={62} />
           <span><b>Toronto Church</b> on the Rock</span>
         </PageLink>
         <button

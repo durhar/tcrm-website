@@ -52,7 +52,8 @@ section, .footer { padding-block: clamp(64px, 9vw, 124px); }
 .header { position: sticky; top: 0; z-index: 20; background: var(--navy); color: var(--white); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; }
 .brand { display: flex; align-items: center; gap: 12px; flex: none; text-decoration: none; font-family: var(--serif), serif; font-size: 18px; line-height: 1.15; }
-.brand svg { width: 46px; height: 46px; }
+.logo { display: block; flex: none; }
+.footer .logo { margin-bottom: 22px; }
 .brand b { display: block; font-weight: 400; }
 .menu, .menu ul, .menu-actions { display: flex; align-items: center; }
 .menu { gap: 18px; }
