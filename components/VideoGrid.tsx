@@ -15,7 +15,7 @@ export async function VideoGrid({ kind }: { kind: "messages" | "worship" }) {
             id={video.id}
             title={video.title}
             date={serviceDate(video.published)}
-            image={kind === "messages" ? thumbnail(video.id) : undefined}
+            image={thumbnail(video.id)}
           />
         </li>
       ))}

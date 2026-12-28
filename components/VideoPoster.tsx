@@ -1,4 +1,4 @@
-/** The cover for worship videos, and the backdrop while a message's picture loads. */
+/** The backdrop while a video's picture loads. */
 export function VideoPoster() {
   return (
     <svg className="poster" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
