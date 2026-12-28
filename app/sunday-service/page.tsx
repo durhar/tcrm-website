@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Icon } from "@/components/Icon";
-import { LatestMessage } from "@/components/LatestMessage";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
@@ -11,8 +10,6 @@ export const metadata: Metadata = {
   title: "Sunday Service",
   description: "Join us Sundays from 10:30 AM to 12:00 PM at 890 Simcoe Street South, Oshawa. What to expect, common questions and how to plan your visit.",
 };
-
-export const revalidate = 3600;
 
 export default function SundayServicePage() {
   return (
@@ -27,16 +24,6 @@ export default function SundayServicePage() {
           <ul className="cards four">
             {sundayService.expect.map((item) => <li key={item.title} className="card reveal"><span className="card-icon"><Icon name={item.icon} /></span><h3>{item.title}</h3><p>{item.text}</p></li>)}
           </ul>
-        </div>
-      </section>
-      <section className="dark watch">
-        <div className="wrap watch-row">
-          <div>
-            <h2>Can’t make it in person? Join us online</h2>
-            <p>We stream live on YouTube every Sunday at 10:30 AM Eastern Time.</p>
-            <a className="button gold" href={youtube.live} target="_blank" rel="noopener">Watch Live</a>
-          </div>
-          <LatestMessage />
         </div>
       </section>
       <section>

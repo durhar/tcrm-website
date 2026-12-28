@@ -4,7 +4,6 @@ import { PageLink } from "@/components/PageLink";
 import { PastorPhoto } from "@/components/PastorPhoto";
 import { Placeholder } from "@/components/Placeholder";
 import { about } from "@/content/pages";
-import { welcome } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "About Us",
@@ -15,12 +14,6 @@ export default function AboutPage() {
   return (
     <>
       <PageHero id="about-hero" subject="cross" title="About Us" text="A church family from many cultures, following Jesus together in Oshawa." />
-      <section className="welcome">
-        <div className="wrap">
-          <h2>{welcome.lead}</h2>
-          <p>{welcome.text}</p>
-        </div>
-      </section>
       <section className="pastor" id="pastor">
         <div className="wrap pastor-row">
           <PastorPhoto />

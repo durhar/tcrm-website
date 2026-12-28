@@ -1,8 +1,6 @@
 import { Features } from "@/components/Features";
-import { Give } from "@/components/Give";
 import { Hero } from "@/components/Hero";
-import { Location } from "@/components/Location";
-import { Radio } from "@/components/Radio";
+import { NextSteps } from "@/components/NextSteps";
 import { Schedule } from "@/components/Schedule";
 import { ServiceTimes } from "@/components/ServiceTimes";
 import { Verse } from "@/components/Verse";
@@ -21,9 +19,7 @@ export default function HomePage() {
       <Features />
       <Schedule />
       <Verse />
-      <Give />
-      <Radio />
-      <Location />
+      <NextSteps />
     </>
   );
 }

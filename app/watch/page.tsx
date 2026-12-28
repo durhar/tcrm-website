@@ -26,10 +26,12 @@ export default function WatchPage() {
       <section>
         <div className="wrap">
           <div className="split-title">
-            <h2>Recent videos</h2>
+            <h2>Earlier messages</h2>
             <a className="button navy" href={youtube.subscribe} target="_blank" rel="noopener">Subscribe on YouTube</a>
           </div>
-          <VideoGrid />
+          <VideoGrid kind="messages" />
+          <h2 className="worship-title">Worship</h2>
+          <VideoGrid kind="worship" />
         </div>
       </section>
       <Radio />

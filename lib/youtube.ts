@@ -30,9 +30,9 @@ export async function getRecentVideos(count = 6): Promise<Video[]> {
   return recentVideos.slice(0, count);
 }
 
-export const isWorship = (title: string) => /^\s*worship/i.test(title);
-
-export async function getLatestMessage(): Promise<Video> {
+/** The newest videos, sorted into messages and worship. */
+export async function getVideos() {
   const videos = await getRecentVideos(15);
-  return videos.find((video) => !isWorship(video.title)) ?? videos[0];
+  const isWorship = (video: Video) => /^\s*worship/i.test(video.title);
+  return { messages: videos.filter((video) => !isWorship(video)), worship: videos.filter(isWorship) };
 }

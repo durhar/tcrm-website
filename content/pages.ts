@@ -15,8 +15,8 @@ export const about = {
 };
 
 export const ministries = [
-  { icon: "prayer", title: "Prayer", text: "We meet to pray on weekday mornings and on Tuesday evenings, by Zoom or phone.", link: "Send a prayer request", href: "#prayer-request" },
-  { icon: "children", title: "Kids", text: "Sunday School every week, and Kids Prayer on Mondays and Thursdays from 6:00 to 6:30 PM.", link: "See Sunday School", href: "/sunday-school" },
+  { icon: "prayer", title: "Prayer", text: "We pray together through the week, by Zoom or phone.", link: "Send a prayer request", href: "#prayer-request" },
+  { icon: "children", title: "Kids", text: "Sunday School every week, and Kids Prayer by Zoom or phone.", link: "See Sunday School", href: "/sunday-school" },
   { icon: "outreach", title: "Outreach", text: "Sharing God’s love in the local church, the community and abroad.", link: "Offer to help", href: "/contact" },
   { icon: "training", title: "Leadership Training", text: "Helping people discover their gifts and grow in serving others.", link: "Ask about training", href: "/contact" },
 ] as const;

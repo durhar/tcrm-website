@@ -1,5 +1,5 @@
-import { youtube } from "@/content/site";
 import { LatestMessage } from "./LatestMessage";
+import { PageLink } from "./PageLink";
 
 export function WatchServices() {
   return (
@@ -7,8 +7,8 @@ export function WatchServices() {
       <div className="wrap watch-row">
         <div>
           <h2>Watch Our Services</h2>
-          <p>Live every Sunday at 10:30 AM Eastern Time. At any other time, catch up on our most recent worship and messages.</p>
-          <a className="button gold" href={youtube.subscribe} target="_blank" rel="noopener">Subscribe on YouTube</a>
+          <p>Missed a Sunday? Click the picture to watch our latest message.</p>
+          <PageLink className="button gold" href="/watch">More messages and worship</PageLink>
         </div>
         <LatestMessage />
       </div>

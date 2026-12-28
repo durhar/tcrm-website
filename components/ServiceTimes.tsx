@@ -1,4 +1,4 @@
-import { services, youtube } from "@/content/site";
+import { services } from "@/content/site";
 import { Icon } from "./Icon";
 
 export function ServiceTimes() {
@@ -11,7 +11,6 @@ export function ServiceTimes() {
         <div className="times-live">
           <Icon name="youtube" />
           <span>Our Sunday services are streamed live on YouTube</span>
-          <a className="button navy" href={youtube.live} target="_blank" rel="noopener">Watch Live</a>
         </div>
       </div>
     </section>

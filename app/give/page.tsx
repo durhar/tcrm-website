@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Give } from "@/components/Give";
 import { PageHero } from "@/components/PageHero";
-import { church } from "@/content/site";
+import { church, giving } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Give",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function GivePage() {
   return (
     <>
-      <PageHero id="give-hero" subject="loaves" title="Give" text="Every gift, large or small, helps us share God’s love in Oshawa and beyond." />
+      <PageHero id="give-hero" subject="loaves" title="Give" text={giving.intro} />
       <Give />
       <section className="band">
         <div className="wrap charity">
@@ -33,7 +33,7 @@ export default function GivePage() {
           </div>
           <ol>
             <li>Sign in to your workplace giving account.</li>
-            <li>Search for <strong>{church.name}</strong>, or for our charity number, <strong>{church.charityNumber}</strong>.</li>
+            <li>Search for <strong>{church.name}</strong>, or for the charity number above.</li>
             <li>Check that the address shown is in Oshawa, Ontario.</li>
             <li>Choose your gift, and look for an option to have your employer match it.</li>
           </ol>

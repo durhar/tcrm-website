@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { Embed } from "@/components/Embed";
 import { Icon } from "@/components/Icon";
+import { MapEmbed } from "@/components/MapEmbed";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
@@ -43,7 +43,7 @@ export default function ContactPage() {
       </section>
       <section className="map-section">
         <div className="wrap">
-          <Embed kind="map" title={`Map to ${church.street}, Oshawa`} src={map.embed} link={map.directions} />
+          <MapEmbed />
         </div>
       </section>
     </>

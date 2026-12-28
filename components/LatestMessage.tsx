@@ -1,16 +1,15 @@
-import { getLatestMessage } from "@/lib/youtube";
-import { Embed } from "./Embed";
+import { serviceDate } from "@/lib/dates";
+import { thumbnail } from "@/lib/thumbnails";
+import { getVideos } from "@/lib/youtube";
+import { VideoCard } from "./VideoCard";
 
 /** The newest message from the church's channel, skipping worship-only videos. */
 export async function LatestMessage() {
-  const video = await getLatestMessage();
+  const [video] = (await getVideos()).messages;
+  if (!video) return null;
   return (
-    <Embed
-      kind="video"
-      title={video.title}
-      src={`https://www.youtube.com/embed/${video.id}?autoplay=1`}
-      link={`https://www.youtube.com/watch?v=${video.id}`}
-      thumbnail={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
-    />
+    <div className="latest">
+      <VideoCard id={video.id} title={video.title} date={serviceDate(video.published)} image={thumbnail(video.id)} />
+    </div>
   );
 }
