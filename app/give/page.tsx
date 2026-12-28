@@ -13,6 +13,18 @@ export default function GivePage() {
     <>
       <PageHero id="give-hero" title="Give" text="Every gift, large or small, helps us share God’s love in Oshawa and beyond." />
       <Give />
+      <section className="band">
+        <div className="wrap charity">
+          <div>
+            <h2>Our registered charity number</h2>
+            <p className="charity-number">{church.charityNumber}</p>
+          </div>
+          <p>
+            The Canada Revenue Agency gives every registered charity its own number. This one belongs to {church.name}.
+            Use it to find us on Benevity, and to be sure your gift goes to the right church, since others have similar names.
+          </p>
+        </div>
+      </section>
       <section className="dark">
         <div className="wrap benevity">
           <div>

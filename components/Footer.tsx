@@ -21,7 +21,7 @@ export function Footer() {
         </nav>
         <Newsletter />
       </div>
-      <p className="wrap legal">Registered charity {church.charityNumber} <PageLink href="/privacy">Privacy</PageLink></p>
+      <p className="wrap legal">Registered charity number {church.charityNumber} <PageLink href="/privacy">Privacy</PageLink></p>
     </footer>
   );
 }

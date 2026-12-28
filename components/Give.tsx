@@ -15,7 +15,7 @@ export function Give() {
             <h3>Benevity</h3>
             <p className="who">If your workplace offers Benevity giving</p>
             <p>Sign in to your workplace giving account and search for our charity number. Your employer may match your gift.</p>
-            <p className="number">{church.charityNumber}</p>
+            <p className="number"><span>Our registered charity number</span>{church.charityNumber}</p>
             <a className="button navy" href={giving.benevity} target="_blank" rel="noopener">Give through Benevity</a>
           </li>
           <li className="card reveal">

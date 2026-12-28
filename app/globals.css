@@ -315,3 +315,8 @@ h2 + .cards { margin-top: 40px; }
   .page-hero { min-height: 0; padding-block: 44px 250px; }
   .page-hero .scene svg { width: 640px; height: 360px; }
 }
+.number span { display: block; font-size: 15px; font-weight: 500; }
+.charity { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(32px, 5vw, 76px); align-items: center; }
+.charity h2 { font-size: clamp(26px, 2.8vw, 36px); }
+.charity-number { margin-top: 10px; font-size: clamp(26px, 3.6vw, 42px); font-weight: 800; line-height: 1.2; }
+@media (max-width: 860px) { .charity { grid-template-columns: minmax(0, 1fr); } }
