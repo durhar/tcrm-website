@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
 import { Placeholder } from "@/components/Placeholder";
 import { SiteForm } from "@/components/SiteForm";
-import { ZoomButton } from "@/components/ZoomButton";
 import { bibleStudy } from "@/content/pages";
 
 export const metadata: Metadata = {
@@ -15,7 +14,6 @@ export default function BibleStudyPage() {
     <>
       <PageHero id="study-hero" subject="bible" title="Bible Study" text="Read, ask questions and grow together. You do not need to know the Bible already.">
         <a className="button gold" href="#join">Join a group</a>
-        <ZoomButton label="Join online" className="button outline" />
       </PageHero>
       <section className="band">
         <div className="wrap">

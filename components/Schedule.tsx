@@ -1,6 +1,5 @@
-import { joinByZoom, schedule } from "@/content/site";
-import { Placeholder } from "./Placeholder";
-import { ZoomButton } from "./ZoomButton";
+import { schedule, zoom } from "@/content/site";
+import { Icon } from "./Icon";
 
 const letters = ["S", "M", "T", "W", "T", "F", "S"];
 
@@ -11,8 +10,15 @@ export function Schedule() {
         <div>
           <h2>Pray with us through the week</h2>
           <p>Join from home, by Zoom or by phone. Everyone is welcome, and you can simply listen.</p>
-          <ZoomButton label="Join by Zoom or phone" />
-          {joinByZoom.placeholder && <Placeholder>Zoom link and phone number</Placeholder>}
+          <a className="button navy" href={zoom.link} target="_blank" rel="noopener">Join on Zoom</a>
+          <div className="dial-in">
+            <h3><Icon name="phone" />Or join by phone</h3>
+            <ol>
+              <li><span>Dial</span><a href={zoom.phoneLink}>{zoom.phone}</a></li>
+              <li><span>Enter the meeting ID, then #</span><strong>{zoom.meetingId} #</strong></li>
+              <li><span>If asked for a participant ID, press</span><strong>#</strong></li>
+            </ol>
+          </div>
         </div>
         <ul className="meetings">
           {schedule.map((meeting) => (

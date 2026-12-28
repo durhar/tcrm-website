@@ -99,7 +99,12 @@ export const schedule = [
     days: [0, 1, 0, 0, 1, 0, 0],
   },
 ];
-export const joinByZoom = { href: "", placeholder: true };
+export const zoom = {
+  link: "https://us02web.zoom.us/j/6216566910",
+  phone: "(647) 374-4685",
+  phoneLink: "tel:+16473744685",
+  meetingId: "621 656 6910",
+};
 
 export const giving = {
   intro:
