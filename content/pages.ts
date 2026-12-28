@@ -26,7 +26,7 @@ export const ministries = [
 // date is year-month-day.
 export type ChurchEvent = { date: string; title: string; time: string; place: string; text: string; placeholder?: boolean };
 export const events: ChurchEvent[] = [
-  { date: "2027-01-30", title: "Community meal", time: "5:00 to 7:00 PM", place: "At the church", text: "An example of how an event looks. Replace it with your own.", placeholder: true },
+  { date: "2027-01-03", title: "Communion Sunday", time: "10:30 AM to 12:00 PM", place: "At the church", text: "Join us for communion during our Sunday service." },
   { date: "2027-02-14", title: "Family Sunday", time: "10:30 AM to 12:00 PM", place: "At the church", text: "An example of how an event looks. Replace it with your own.", placeholder: true },
   { date: "2027-03-28", title: "Easter Sunday", time: "10:30 AM to 12:00 PM", place: "At the church", text: "Celebrate the resurrection with us. The time is still to be confirmed.", placeholder: true },
 ];
