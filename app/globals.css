@@ -308,8 +308,8 @@ h2 + .cards { margin-top: 40px; }
 .embed-caption span { flex: none; color: var(--gold-light); font-weight: 700; font-size: 16px; }
 .embed-face.map { background: radial-gradient(circle at 50% 42%, #4a78bf 0 12%, #3a65a8 12.300% 26%, #2c5290 26.300% 42%, #21437a 42.300% 60%, #1b335f 60.300%); }
 
-.pastor-photo { position: relative; overflow: hidden; border-radius: 240px 240px var(--radius) var(--radius); background: linear-gradient(#24457d, #a8748a 62%, #efa95c); }
-.pastor-photo::before { content: ""; position: absolute; left: 50%; top: 14%; width: 92%; aspect-ratio: 1; border-radius: 50%; background: #ffdd98; opacity: .5; transform: translateX(-50%); }
+.pastor-photo { position: relative; overflow: hidden; border-radius: 240px 240px var(--radius) var(--radius); background: linear-gradient(#8fc1ea, #ffe9b8 60%, #f6c667); }
+.pastor-photo::before { content: ""; position: absolute; left: 50%; top: 14%; width: 92%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(#fffdf5, #fff3cf 55%, transparent 72%); transform: translateX(-50%); }
 .pastor-photo img { position: relative; display: block; width: 100%; height: auto; padding-top: 12%; }
 .pastor { background: var(--white); }
 .pastor-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
