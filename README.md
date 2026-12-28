@@ -18,6 +18,7 @@ Then open http://localhost:3000.
 | --- | --- |
 | `content/site.ts` | Times, links, giving details and home page wording |
 | `content/pages.ts` | Wording for the other pages, including the events list |
+| `content/verses.json` | 366 King James Version verses, one shown each day |
 | `app/` | One folder per page |
 | `components/` | One file per section of the page |
 | `app/globals.css` | Colours, fonts and layout |

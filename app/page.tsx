@@ -9,6 +9,8 @@ import { Verse } from "@/components/Verse";
 import { WatchServices } from "@/components/WatchServices";
 import { Welcome } from "@/components/Welcome";
 
+export const revalidate = 3600;
+
 export default function HomePage() {
   return (
     <>

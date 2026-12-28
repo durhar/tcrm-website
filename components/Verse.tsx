@@ -1,5 +1,8 @@
-import { scripture, verseOfTheDay } from "@/content/site";
-import { Placeholder } from "./Placeholder";
+import { scripture } from "@/content/site";
+import verses from "@/content/verses.json";
+import { today } from "@/lib/dates";
+import { verseFor } from "@/lib/verses";
+import { DailyVerse } from "./DailyVerse";
 
 export function Verse() {
   return (
@@ -9,12 +12,7 @@ export function Verse() {
           <blockquote>{scripture.text}</blockquote>
           <figcaption>{scripture.reference}</figcaption>
         </figure>
-        <div className="verse-card reveal">
-          <h2>Verse of the Day</h2>
-          <p>{verseOfTheDay.text}</p>
-          <p className="verse-ref">{verseOfTheDay.reference}</p>
-          {verseOfTheDay.placeholder && <Placeholder>daily verse</Placeholder>}
-        </div>
+        <DailyVerse initial={verseFor(today(), verses)} />
       </div>
     </section>
   );

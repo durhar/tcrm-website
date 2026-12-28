@@ -102,11 +102,6 @@ export const schedule = [
 ];
 export const joinByZoom = { href: "", placeholder: true };
 
-export const verseOfTheDay = {
-  text: "The verse for today will appear here.",
-  reference: "Book 0:0",
-  placeholder: true,
-};
 export const scripture = {
   text: "The grass withers, the flower fades, but the word of our God will stand forever.",
   reference: "Isaiah 40:8 (ESV)",
