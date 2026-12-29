@@ -9,7 +9,12 @@ import "./globals.css";
 const serif = Young_Serif({ weight: "400", subsets: ["latin"], variable: "--serif" });
 const sans = Figtree({ subsets: ["latin"], variable: "--sans" });
 
+// Netlify supplies the site's address. Search engines are asked to stay away until LAUNCHED is true.
+const LAUNCHED = false;
+
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.URL ?? "http://localhost:3000"),
+  robots: LAUNCHED ? undefined : { index: false, follow: false },
   title: {
     default: "Toronto Church on the Rock Ministries | Church in Oshawa",
     template: "%s | Toronto Church on the Rock Ministries",

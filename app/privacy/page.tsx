@@ -15,11 +15,11 @@ export default function PrivacyPage() {
       <div className="wrap prose">
         <Placeholder>draft for the church to review before launch</Placeholder>
         <h2>What you send us</h2>
-        <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you, plan for your visit or arrange for you to volunteer.</p>
+        <p>When you fill in a form, we receive what you type, such as your name, email address and message. We use it only to answer you, pray for you, plan for your visit or arrange for you to volunteer. Forms are handled by Netlify, the company that hosts this website, and emailed to the church.</p>
         <h2>Prayer requests</h2>
-        <p>Prayer requests go to our prayer team. If you tick the confidential box, only the pastor reads yours.</p>
+        <p>Prayer requests arrive in the church’s email inbox and are shared with our prayer team. If you tick the confidential box, we pass yours to the pastor and do not share it with the prayer team.</p>
         <h2>Church news</h2>
-        <p>We email you church news only if you ask us to. Every email has a link to unsubscribe.</p>
+        <p>We email you church news only if you ask us to. You can stop at any time by replying to one of our emails or contacting us.</p>
         <h2>Giving</h2>
         <p>Gifts are made on the websites of Benevity and CanadaHelps or through your bank. This website never sees your payment details.</p>
         <h2>Videos and maps</h2>

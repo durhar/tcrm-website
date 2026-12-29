@@ -60,13 +60,13 @@ export default function MinistriesPage() {
           <SiteForm
             id="prayer-request"
             title="How can we pray for you?"
-            intro="Your request goes to our prayer team by email. If you are in danger, please call 911."
+            intro="Your request goes to the church by email and is shared with our prayer team. If you are in danger, please call 911."
             button="Send prayer request"
             fields={[
               { name: "name", label: "Your name", optional: true, autoComplete: "name" },
               { name: "email", label: "Email, if you would like a reply", type: "email", optional: true, autoComplete: "email" },
               { name: "request", label: "Your prayer request", type: "textarea" },
-              { name: "confidential", label: "Keep this confidential to the pastor", type: "checkbox", optional: true },
+              { name: "confidential", label: "Please share this only with the pastor", type: "checkbox", optional: true },
             ]}
           />
         </div>

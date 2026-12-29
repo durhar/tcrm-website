@@ -1,5 +1,6 @@
 "use client";
-import { notify } from "@/lib/notify";
+import { useSend } from "@/lib/send";
+import { FormStatus, SpamTrap } from "./FormStatus";
 
 export type Field = {
   name: string;
@@ -11,21 +12,17 @@ export type Field = {
 };
 type Props = { id: string; title: string; intro: string; fields: Field[]; button: string };
 
-/** Every form on the site. Sending is connected before launch. */
+/** Every form on the site. Add new forms and fields to public/__forms.html too. */
 export function SiteForm({ id, title, intro, fields, button }: Props) {
+  const { state, onSubmit } = useSend(id);
   return (
-    <form
-      id={id}
-      className="site-form"
-      onSubmit={(event) => {
-        event.preventDefault();
-        notify("This form is switched on before launch. Nothing was sent.");
-      }}
-    >
+    <form id={id} className="site-form" onSubmit={onSubmit}>
       <h2>{title}</h2>
       <p>{intro}</p>
       <div className="fields">{fields.map((field) => <Input key={field.name} formId={id} field={field} />)}</div>
-      <button type="submit" className="button gold">{button}</button>
+      <SpamTrap />
+      <button type="submit" className="button gold" aria-disabled={state === "sending"}>{state === "sending" ? "Sending" : button}</button>
+      <FormStatus state={state} thanks="Thank you. We have received this and will be in touch if you asked for a reply." />
     </form>
   );
 }
@@ -36,7 +33,7 @@ function Input({ formId, field }: { formId: string; field: Field }) {
   if (type === "checkbox") {
     return (
       <label className="check wide" htmlFor={shared.id}>
-        <input {...shared} type="checkbox" />{label}
+        <input {...shared} type="checkbox" value="Yes" />{label}
       </label>
     );
   }

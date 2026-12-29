@@ -29,7 +29,12 @@ Items marked `placeholder: true` in the `content` folder still need real content
 ## Before launch
 
 - Replace the hero artwork and logo
-- Connect the forms and newsletter, which do not send anything yet
+- Add the email notification to the church address in Netlify, then send a test from each form
+- Set `LAUNCHED` to true in `app/layout.tsx` so search engines list the site
 - Add the check that shows the YouTube live stream when the channel is live
+
+## Forms
+
+Netlify Forms receives every form. A new form or field must also be added to `public/__forms.html`.
 
 Do not put passwords or keys in this repository. Use a `.env.local` file, which Git ignores.
